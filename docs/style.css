@@ -330,6 +330,116 @@ tr.warn {
 .note a {
   white-space: nowrap;
 }
+.watch {
+  display: inline-block;
+  margin: 12px 0 0 18px;
+  color: #14624d;
+  font-size: 15px;
+}
+.comparisons {
+  border-top: 1px solid #cbd3d1;
+  padding: 58px 0 64px;
+}
+.motion-player {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(284px, 1fr);
+  column-gap: 4%;
+  row-gap: 20px;
+  margin-top: 28px;
+}
+.motion-player figure {
+  grid-column: 1;
+  scroll-margin-top: 216px;
+}
+.motion-player video {
+  aspect-ratio: 16/9;
+}
+.clip-list {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: start;
+  display: grid;
+  gap: 12px;
+}
+.clip-list:empty {
+  display: none;
+}
+.clip-list a {
+  display: grid;
+  grid-template-columns: 42% 1fr;
+  grid-template-rows: auto auto;
+  align-content: center;
+  align-items: end;
+  padding: 10px;
+  column-gap: 16px;
+  border-radius: 12px;
+  border: 1px solid #cbd3d1;
+  background: white;
+}
+.clip-list a:hover {
+  text-decoration: none;
+  border-color: #14624d;
+}
+.clip-list a[aria-current] {
+  background: #e4f7eb;
+  border-color: #14624d;
+  box-shadow: inset 0 0 0 1px #14624d;
+}
+.clip-list img {
+  width: 100%;
+  grid-row: 1 / 3;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 6px;
+  align-self: center;
+}
+.clip-list strong {
+  font-size: clamp(16px, 1.45vw, 18px);
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+.clip-list small {
+  align-self: start;
+  margin-top: 4px;
+  font: 13px/1.4 var(--mono);
+  color: var(--muted);
+}
+@media (max-width: 920px) {
+  .motion-player {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .clip-list {
+    grid-column: 1;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 8px;
+  }
+  .clip-list a {
+    grid-template-columns: 1fr;
+    padding: 10px 2px;
+    text-align: center;
+  }
+  .clip-list img {
+    display: none;
+  }
+  .clip-list strong {
+    font-size: 15px;
+  }
+  .clip-list small {
+    margin-top: 2px;
+    font-size: 12px;
+  }
+  .watch {
+    margin: 16px 12px 0 0;
+  }
+  .comparisons {
+    padding: 40px 0;
+  }
+  .motion-player figure {
+    scroll-margin-top: 305px;
+  }
+}
 .process,
 .team {
   padding: 68px 0;
@@ -473,6 +583,15 @@ footer a {
   }
   .legend span:before {
     width: 16px;
+  }
+}
+@media (max-width: 500px) {
+  .clip-list strong {
+    width: min-content;
+    justify-self: center;
+  }
+  .motion-player figure {
+    scroll-margin-top: 357px;
   }
 }
 @media (max-width: 375px) {

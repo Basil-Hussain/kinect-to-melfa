@@ -18,12 +18,16 @@
       property="og:image"
       content="https://basil-hussain.github.io/kinect-to-melfa/media/preview.jpg"
     />
-    <meta property="og:image:alt" content="The RV-8CRL in the lab and the title Kinect to MELFA" />
+    <meta
+      property="og:image:alt"
+      content="The RV-8CRL in the lab and the title Kinect to MELFA"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#102132" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="targets.js"></script>
     <script defer src="explorer.js"></script>
+    <script defer src="comparisons.js"></script>
   </head>
   <body>
     <header class="wrap">
@@ -44,6 +48,7 @@
         Kinect to MELFA
       </a>
       <nav>
+        <a href="#comparisons">Comparisons</a>
         <a href="#explore">Joint data</a><a href="#process">Simulations</a>
         <a class="code" href="https://github.com/Basil-Hussain/kinect-to-melfa">GitHub</a>
       </nav>
@@ -54,13 +59,14 @@
           <div class="eyebrow">Robotics capstone &nbsp; / &nbsp; Nashik, India</div>
           <h1>Teaching a robot by demonstration</h1>
           <p>
-            We recorded a spray-painting gesture with a Kinect and mapped four rotation channels to
-            a six-axis Mitsubishi robot in RoboDK.
+            We recorded a spray-painting gesture with a Kinect and mapped four rotation channels
+            to a six-axis Mitsubishi robot in RoboDK.
           </p>
           <p class="role">
             <strong>Basil Hussain</strong> · Motion capture, Python conversion and data analysis
           </p>
-          <a class="primary" href="#explore">Explore 96 targets &nbsp; ↓</a>
+          <a class="primary" href="#comparisons">Watch comparisons &nbsp; ↓</a>
+          <a class="watch" href="#explore">Explore 96 targets &nbsp; →</a>
         </div>
         <figure>
           <video
@@ -76,9 +82,74 @@
           <figcaption>RV-8CRL · Separate paint-free lab test, 36 s</figcaption>
         </figure>
       </section>
+      <section class="wrap comparisons" id="comparisons" aria-labelledby="compare-heading">
+        <div class="eyebrow">01 &nbsp; / &nbsp; Motion comparisons</div>
+        <h2 id="compare-heading">Human and robot, side by side</h2>
+        <p>
+          The person is on the left. The right side shows a RoboDK simulation or, in the
+          spray-painting clip, the physical robot.
+        </p>
+        <div class="motion-player">
+          <div class="clip-list" role="group" aria-label="Choose a motion"></div>
+          <figure id="hello" data-title="Hello wave" data-duration="8.1 s">
+            <video
+              aria-label="A person lifts a hand to wave beside a RoboDK arm tracing the arc of the gesture."
+              controls
+              playsinline
+              muted
+              loop
+              preload="none"
+              poster="media/hello.jpg"
+              src="media/hello.mp4"
+            >
+              <a href="media/hello.mp4">Open Hello wave (MP4)</a>
+            </video>
+            <figcaption>
+              <strong>Hello wave.</strong> The demonstrator raises an arm to wave. On the right,
+              the yellow curve traces the simulated wrist’s path.
+            </figcaption>
+          </figure>
+          <figure id="shoulder" data-title="Shoulder motion" data-duration="8.5 s">
+            <video
+              aria-label="An outstretched arm swings from the shoulder beside the simulated robot."
+              controls
+              playsinline
+              muted
+              loop
+              preload="none"
+              poster="media/shoulder.jpg"
+              src="media/shoulder.mp4"
+            >
+              <a href="media/shoulder.mp4">Open Shoulder motion (MP4)</a>
+            </video>
+            <figcaption>
+              <strong>Shoulder motion.</strong> Watch the outstretched arm swing from the shoulder
+              and compare its arc with the robot’s tool tip in RoboDK.
+            </figcaption>
+          </figure>
+          <figure id="spray" data-title="Spray painting" data-duration="10.4 s">
+            <video
+              aria-label="A human spray-painting gesture beside a separately recorded paint-free RV-8CRL lab test."
+              controls
+              playsinline
+              muted
+              loop
+              preload="none"
+              poster="media/spray.jpg"
+              src="media/spray.mp4"
+            >
+              <a href="media/spray.mp4">Open Spray painting (MP4)</a>
+            </video>
+            <figcaption>
+              <strong>Spray painting.</strong> A spray-painting gesture beside a paint-free
+              RV-8CRL lab run. These separate recordings play at their original speeds.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
       <section class="dark" id="explore">
         <div class="wrap">
-          <div class="eyebrow">01 &nbsp; / &nbsp; Target explorer</div>
+          <div class="eyebrow">02 &nbsp; / &nbsp; Target explorer</div>
           <h2>Where did the joint angles change?</h2>
           <p>
             At 93 of 96 targets, all six angles agree within 0.01°. Select a flagged target to see
@@ -132,16 +203,17 @@
           <div class="note">
             <p>
               Δ is station minus mapped angle in degrees. Playback steps through targets in order.
-              Times refer to the Kinect recording. The video above comes from a separate trial.
+              Times refer to the Kinect recording. The lab video comes from a separate trial.
             </p>
-            <a href="https://github.com/Basil-Hussain/kinect-to-melfa/blob/main/results/targets.csv"
+            <a
+              href="https://github.com/Basil-Hussain/kinect-to-melfa/blob/main/results/targets.csv"
               >View all values</a
             >
           </div>
         </div>
       </section>
       <section class="wrap process" id="process">
-        <div class="eyebrow">02 &nbsp; / &nbsp; Project recordings</div>
+        <div class="eyebrow">03 &nbsp; / &nbsp; Project recordings</div>
         <h2>From skeleton to workcell</h2>
         <p>
           These clips show a separate BVH example and two ways to reach hanging shock absorbers.
@@ -200,7 +272,7 @@
       </section>
       <section class="wrap team" id="credits">
         <div>
-          <div class="eyebrow">03 &nbsp; / &nbsp; Team</div>
+          <div class="eyebrow">04 &nbsp; / &nbsp; Team</div>
           <h2>Project credits</h2>
         </div>
         <div>

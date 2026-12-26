@@ -103,3 +103,9 @@ For a follow-up experiment, instrument a fresh, supervised paint-free trial. Rec
 The original project report was *Development of Robotic System for Spray Painting Operation using Mimicking Technology*, K. K. Wagh Institute of Engineering Education & Research, 2023–24. The capture workflow appears in chapter 3, the shoulder design on printed pages 40–43, and the controller and demonstration on pages 49–51. The technical notes here summarize that work without reproducing signed documents or student records.
 
 The lab clip is a silent crop from 12 to 48 seconds of the original lab recording. The skeleton video illustrates the separate 293-frame example. The booth and gantry clips are excerpts from separate RoboDK simulations. The preview places them side by side for comparison of project stages. They have independent timelines.
+
+### Side-by-side motion recordings
+
+The [motion viewer](https://basil-hussain.github.io/kinect-to-melfa/#comparisons) puts the human demonstration on the left. The Hello and Shoulder clips preserve the original split-screen edits, including all frames at 60 fps and the RoboDK view on the right. The web copies use H.264 and omit audio.
+
+The [spray-painting comparison](https://basil-hussain.github.io/kinect-to-melfa/#spray) pairs the 10.4-second gesture from `SPRAYPAINTING KINECT.mp4` with a crop of the paint-free lab recording from 13.0 to 23.4 seconds. This side-by-side edit uses separate trials at their original playback speeds. The recordings share no time reference and cannot establish physical tracking accuracy.

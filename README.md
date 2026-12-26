@@ -6,7 +6,7 @@
 
 We recorded an arm sweep with a Kinect, converted the motion into joint angles in Python and inspected the result in RoboDK. Our team also demonstrated paint-free motion on a six-axis Mitsubishi MELFA RV-8CRL in the lab.
 
-**[Watch the robot and explore the joint data](https://basil-hussain.github.io/kinect-to-melfa/)** · [Engineering notes](docs/engineering.md) · [All 96 targets](results/targets.csv)
+**[Interactive portfolio](https://basil-hussain.github.io/kinect-to-melfa/)** · [Motion comparisons](https://basil-hussain.github.io/kinect-to-melfa/#comparisons) · [Joint explorer](https://basil-hussain.github.io/kinect-to-melfa/#explore) · [Engineering notes](docs/engineering.md) · [All 96 targets](results/targets.csv)
 
 [![Three separate project clips showing BVH skeleton playback, a simulated paint booth and a Mitsubishi robot moving in the lab](docs/media/demo.gif)](https://basil-hussain.github.io/kinect-to-melfa/)
 
@@ -15,6 +15,14 @@ We recorded an arm sweep with a Kinect, converted the motion into joint angles i
 **Basil Hussain · My contribution**
 
 I worked on the Kinect capture setup, wrote Python routines to extract and convert motion data, and prepared the recordings for comparison with robot targets.
+
+## Human and robot, side by side
+
+Select a preview to watch the motion. The human demonstration appears on the left. The right shows a RoboDK simulation or, for spray painting, a separately recorded lab trial.
+
+| [▶ Hello wave · 8.1 s](https://basil-hussain.github.io/kinect-to-melfa/#hello) | [▶ Shoulder motion · 8.5 s](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [▶ Spray painting · 10.4 s](https://basil-hussain.github.io/kinect-to-melfa/#spray) |
+| :---: | :---: | :---: |
+| [![A person lifts a hand to wave beside a RoboDK arm tracing the arc of the gesture.](docs/media/hello.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#hello) | [![An outstretched arm swings from the shoulder beside the simulated robot.](docs/media/shoulder.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [![A human spray-painting gesture beside a separately recorded paint-free RV-8CRL lab test.](docs/media/spray.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#spray) |
 
 ## What the comparison revealed
 
