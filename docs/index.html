@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinect to MELFA · Basil Hussain and team</title>
+  <meta name="description" content="Explore a Kinect arm sweep, 96 RoboDK targets and a paint-free Mitsubishi RV-8CRL lab test. A robotics capstone at K. K. Wagh, Nashik.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="targets.js"></script>
+  <script defer src="explorer.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 42 38" width="42" height="38" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+        <path d="M2 34h21M11 34V22l9-13 13 9v8M28 30l5-5 5 5"/>
+        <circle cx="20" cy="9" r="5" fill="#97f4c4"/><circle cx="11" cy="22" r="4" fill="white"/>
+      </svg>
+      Kinect to MELFA
+    </a>
+    <nav><a href="#explore">Joint data</a><a href="#process">Simulations</a>
+      <a class="code" href="https://github.com/Basil-Hussain/kinect-to-melfa">GitHub</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Robotics capstone &nbsp; / &nbsp; Nashik, India</div>
+        <h1>Teaching a robot by demonstration</h1>
+        <p>We recorded a spray-painting gesture with a Kinect and mapped four rotation channels to a six-axis Mitsubishi robot in RoboDK.</p>
+        <p class="role"><strong>Basil Hussain</strong> · Motion capture, Python conversion and data analysis</p>
+        <a class="primary" href="#explore">Explore 96 targets &nbsp; ↓</a>
+      </div>
+      <figure>
+        <video aria-label="Paint-free movement of the Mitsubishi RV-8CRL in the laboratory" controls playsinline muted loop preload="none" poster="media/lab.jpg" src="media/lab.mp4"></video>
+        <figcaption>RV-8CRL · Separate paint-free lab test, 36 s</figcaption>
+      </figure>
+    </section>
+    <section class="dark" id="explore">
+      <div class="wrap">
+        <div class="eyebrow">01 &nbsp; / &nbsp; Target explorer</div>
+        <h2>Where did the joint angles change?</h2>
+        <p>At 93 of 96 targets, all six angles agree within 0.01°. Select a flagged target to see where the stored motion departs from the capture.</p>
+        <div class="dashboard">
+          <div class="plot">
+            <div class="toolbar">
+              <div class="tabs" role="group" aria-label="Select a moving joint">
+                <button data-joint="1">J1</button><button data-joint="2">J2</button>
+                <button data-joint="3">J3</button><button data-joint="5">J5</button>
+              </div>
+              <span id="channel"></span>
+            </div>
+            <div class="legend"><span>Mapped BVH</span><span>RoboDK station</span></div>
+            <svg id="graph" role="img" aria-label="Angle in degrees by target number"></svg>
+            <div class="transport">
+              <button id="play">Play</button>
+              <input id="seek" type="range" min="1" max="96" value="45" aria-label="Target number">
+              <output id="position" for="seek"></output>
+            </div>
+          </div>
+          <aside>
+            <div class="eyebrow" id="frame"></div>
+            <h3 id="target"></h3>
+            <table aria-label="Joint comparison in degrees">
+              <thead><tr><th>Axis</th><th>BVH</th><th>Station</th><th>Δ</th></tr></thead>
+              <tbody id="readings"></tbody>
+            </table>
+            <div class="flags" aria-label="Jump to a difference"><span>Review</span>
+              <button data-target="34">T34</button><button data-target="45">T45</button><button data-target="61">T61</button>
+            </div>
+          </aside>
+        </div>
+        <noscript>Enable JavaScript for the explorer or open the CSV files on GitHub.</noscript>
+        <div class="note"><p>Δ is station minus mapped angle in degrees. Playback steps through targets in order. Times refer to the Kinect recording. The video above comes from a separate trial.</p>
+          <a href="https://github.com/Basil-Hussain/kinect-to-melfa/blob/main/results/targets.csv">View all values</a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap process" id="process">
+      <div class="eyebrow">02 &nbsp; / &nbsp; Project recordings</div>
+      <h2>From skeleton to workcell</h2>
+      <p>These clips show a separate BVH example and two ways to reach hanging shock absorbers. Each recording illustrates a design step.</p>
+      <div class="films">
+        <figure><video aria-label="Skeleton moving in BVHacker" controls playsinline muted loop preload="none" poster="media/skeleton.jpg" src="media/skeleton.mp4"></video>
+          <h3>Inspect the capture</h3><figcaption>The skeleton view isolates the arm sweep before joint selection.</figcaption></figure>
+        <figure><video aria-label="Articulated robot inside a simulated paint booth" controls playsinline muted loop preload="none" poster="media/booth.jpg" src="media/booth.mp4"></video>
+          <h3>Articulated arm</h3><figcaption>The wrist can change its approach angle as the arm reaches across the fixture.</figcaption></figure>
+        <figure><video aria-label="Simulated Cartesian paint booth" controls playsinline muted loop preload="none" poster="media/gantry.jpg" src="media/gantry.mp4"></video>
+          <h3>Cartesian gantry</h3><figcaption>Linear axes move the spray head along the row and up and down each part.</figcaption></figure>
+      </div>
+    </section>
+    <section class="wrap team">
+      <div><div class="eyebrow">03 &nbsp; / &nbsp; Team</div><h2>Project credits</h2></div>
+      <div>
+        <p><strong>Basil Wahid Hussain, Bhargav Ravindra Koshti, Shriraj Pramod Kasar and Vivek Prakash Gholap</strong></p>
+        <p>Robotics and Automation Engineering, K. K. Wagh Institute of Engineering Education &amp; Research, Nashik · 2023–24</p>
+        <p>Guided by Prof. Dr. P. J. Pawar, with industrial guidance from Vijay Deore at Gabriel India Limited. Dinaz Kazi contributed to the subsequent research and simulation analysis.</p>
+        <a href="https://github.com/Basil-Hussain/kinect-to-melfa/blob/main/docs/engineering.md">Read the engineering notes</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Offline programming · Mitsubishi MELFA RV-8CRL</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

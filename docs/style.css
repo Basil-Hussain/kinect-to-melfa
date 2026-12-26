@@ -1,0 +1,99 @@
+:root{--ink:#102132;--green:#97f4c4;--warm:#f7f8f4;--muted:#485b69;--amber:#ffc480;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--warm);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{width:min(1140px,90%);margin:auto}
+header,nav,footer,.brand,.toolbar,.transport,.flags,.legend,.note{display:flex;align-items:center}
+header,footer,.toolbar,.note{justify-content:space-between}
+header{height:78px;border-bottom:1px solid #cbd3d1}
+a{color:inherit;text-decoration:none;font-weight:650}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+.brand{gap:9px;font-size:21px;letter-spacing:-.8px}
+nav{font-size:14px;gap:32px}
+.code,.primary{display:inline-block;border:1px solid;border-radius:7px;padding:8px 17px}
+.hero,.team,.dashboard,.films{display:grid;gap:5%;align-items:center}
+.hero{grid-template-columns:1.17fr 1fr;padding:60px 0 66px}
+.eyebrow,#channel,.flags span,.legend,output,td,th,button{font-family:var(--mono)}
+.eyebrow,.flags span{font-size:12px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase}
+.eyebrow{color:#14624d}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.07;letter-spacing:-.05em}
+h1{font-size:clamp(46px,5.4vw,78px);max-width:12ch;margin:18px 0 22px}
+h2{font-size:clamp(32px,3.6vw,48px);margin:15px 0}
+h3{font-size:24px}
+p,figcaption{color:var(--muted);max-width:72ch}
+.hero p{max-width:46ch;font-size:19px}
+.hero .role{font-size:15px;margin:20px 0 28px}
+strong{color:var(--ink)}
+.primary{background:var(--ink);color:white;font-size:15px;padding:14px 20px}
+.primary:hover{background:#165445;text-decoration:none}
+video{width:100%;display:block;border-radius:12px;background:var(--ink);object-fit:contain}
+.hero figure{max-width:468px;justify-self:end;width:100%}
+.hero video{aspect-ratio:468/448}
+figcaption{font-size:15px;margin-top:10px}
+.hero figcaption{font-size:13px}
+.dark{background:var(--ink);color:white;padding:58px 0}
+.dark p,.legend,#channel{color:#bfccd6}
+.dark .eyebrow,.note a{color:var(--green)}
+.dashboard{border:1px solid #395062;border-radius:14px;grid-template-columns:minmax(0,1.8fr) minmax(290px,1fr);gap:0;margin-top:28px;overflow:hidden;background:#152a3d}
+.plot,aside{padding:26px}
+aside{border-left:1px solid #395062}
+button{background:transparent;border:1px solid #557081;border-radius:6px;color:inherit;padding:8px 12px;font-size:14px;cursor:pointer;min-height:37px}
+button:hover{background:#33516a}
+:focus-visible{outline:3px solid #45a5fd;outline-offset:3px}
+button[aria-pressed=true],#play{background:var(--green);color:#0d2a29;border-color:transparent;font-weight:bold}
+.tabs,.flags{display:flex;gap:6px}
+#channel,.legend,output{font-size:13px}
+.legend{gap:18px;margin:20px 0 5px;flex-wrap:wrap}
+.legend span:before{display:inline-block;content:"";width:22px;border-top:3px solid var(--green);vertical-align:middle;margin-right:7px}
+.legend span+span:before{border-top:3px dashed var(--amber)}
+#graph{display:block;width:100%;height:230px;cursor:crosshair;touch-action:pan-y}
+.transport{gap:14px;margin-top:12px}
+#seek{accent-color:var(--green);flex:1;min-width:40px;cursor:pointer}
+#play{min-width:75px}
+output{white-space:nowrap}
+aside h3{font-size:30px;margin:10px 0 18px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:6px 0;border-bottom:1px solid #354c5d}
+td:first-child,th:first-child{text-align:left}
+th{color:#b6c8d6;font-weight:400}
+tr.active{color:var(--green)}
+tr.warn{color:var(--amber);font-weight:700}
+.flags{margin-top:20px;color:var(--amber)}
+.flags span{margin-right:auto}
+.flags button[aria-pressed=true]{background:var(--amber)}
+.note{gap:25px;font-size:14px;margin-top:16px}
+.note p{max-width:86ch}
+.note a{white-space:nowrap}
+.process,.team{padding:68px 0}
+.films{grid-template-columns:.85fr 1.15fr 1.15fr;gap:22px;align-items:start;margin-top:32px}
+.films video{height:clamp(175px,18vw,245px)}
+.films h3{margin-top:20px;letter-spacing:-.03em;font-size:21px}
+.team,footer{border-top:1px solid #cbd3d1}
+.team{grid-template-columns:1fr 1.7fr;align-items:start}
+.team p{margin-bottom:13px}
+.team a{color:#14624d}
+footer{gap:15px;font-size:13px;padding:22px 0 32px}
+footer a{white-space:nowrap}
+@media(max-width:920px){
+  .hero{padding:44px 0}.hero p{font-size:16px}.plot,aside{padding:18px}
+  .dashboard{grid-template-columns:minmax(0,1fr) 310px}
+  .toolbar{flex-wrap:wrap;gap:12px}
+  .films{gap:15px}
+}
+@media(max-width:760px){
+  header{height:68px}.brand{font-size:18px}.brand svg{width:32px}nav a:not(.code){display:none}
+  .hero,.team,.films,.dashboard{grid-template-columns:1fr;gap:24px}
+  .hero figure{justify-self:center}.hero{padding:36px 0}.hero .role{margin:14px 0 20px}
+  h1{max-width:15ch;font-size:clamp(43px,9vw,63px)}
+  .dashboard{gap:0}.dark,.process,.team{padding:42px 0}
+  aside{border-left:none;border-top:1px solid #395062}
+  .note{display:block}.note a{display:inline-block;margin-top:14px}
+  .films video{height:auto;max-height:330px}
+  .team,.films{gap:18px}.team h2{margin-bottom:0}
+  .hero p,.team p,.dark p,.process p{font-size:16px}.note p{font-size:13px}
+  #graph{height:195px}.legend{gap:10px;font-size:11px}.legend span:before{width:16px}
+}
+@media(max-width:375px){
+  .plot,aside{padding:12px}.brand{font-size:16px}.code{padding:6px 12px}
+  table{font-size:12px}.flags span{font-size:11px}button{padding:6px 9px}
+}

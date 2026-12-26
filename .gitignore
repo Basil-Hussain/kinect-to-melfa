@@ -13,3 +13,4 @@ dist/
 *.exe
 *.bak
 *.log
+sweep.csv
