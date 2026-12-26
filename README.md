@@ -4,9 +4,9 @@
 
 We recorded an arm sweep with a Kinect, converted the motion into joint angles in Python and inspected the result in RoboDK. Our team also demonstrated paint-free motion on a six-axis Mitsubishi MELFA RV-8CRL in the lab.
 
-[Explore the joint data](results/targets.csv) · [Watch the lab test](docs/media/lab.mp4) · [Read the engineering notes](docs/engineering.md)
+**[Watch the robot and explore the joint data](https://basil-hussain.github.io/kinect-to-melfa/)** · [Engineering notes](docs/engineering.md) · [All 96 targets](results/targets.csv)
 
-![Three separate project clips showing BVH skeleton playback, a simulated paint booth and a Mitsubishi robot moving in the lab](docs/media/demo.gif)
+[![Three separate project clips showing BVH skeleton playback, a simulated paint booth and a Mitsubishi robot moving in the lab](docs/media/demo.gif)](https://basil-hussain.github.io/kinect-to-melfa/)
 
 *These clips show separate project stages. The lab video documents physical motion. The numerical comparison below uses the saved simulation.*
 
@@ -35,7 +35,7 @@ python -m mimic --check
 python -m unittest discover -s tests -v
 ```
 
-Open [docs/index.html](docs/index.html) in a browser from the downloaded folder. Select **T34**, **T45** or **T61** to inspect the affected joint, or play through the full sequence.
+Use the [live joint explorer](https://basil-hussain.github.io/kinect-to-melfa/#explore) or open `docs/index.html` in your downloaded folder. Select **T34**, **T45** or **T61** to inspect the affected joint, or play through the full sequence.
 
 To convert every frame of a compatible recording or rebuild the example outputs, run these commands from the repository root.
 
