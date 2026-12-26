@@ -46,6 +46,12 @@
   }
 
   function linkedClip() {
+    // Keep previously shared links pointing to the replacement demonstration.
+    if (location.hash === "#spray") {
+      if (location.protocol !== "file:") history.replaceState(null, "", "#shoulder");
+      gallery.scrollIntoView();
+      return document.getElementById("shoulder");
+    }
     return clips.find((clip) => "#" + clip.id === location.hash);
   }
 

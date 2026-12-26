@@ -106,6 +106,4 @@ The lab clip is a silent crop from 12 to 48 seconds of the original lab recordin
 
 ### Side-by-side motion recordings
 
-The [motion viewer](https://basil-hussain.github.io/kinect-to-melfa/#comparisons) puts the human demonstration on the left. The Hello and Shoulder clips preserve the original split-screen edits, including all frames at 60 fps and the RoboDK view on the right. The web copies use H.264 and omit audio.
-
-The [spray-painting comparison](https://basil-hussain.github.io/kinect-to-melfa/#spray) pairs the 10.4-second gesture from `SPRAYPAINTING KINECT.mp4` with a crop of the paint-free lab recording from 13.0 to 23.4 seconds. This side-by-side edit uses separate trials at their original playback speeds. The recordings share no time reference and cannot establish physical tracking accuracy.
+The [motion viewer](https://basil-hussain.github.io/kinect-to-melfa/#comparisons) shows the human demonstration on the left and the RoboDK simulation on the right. Both [Shoulder motion](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) and [Hello wave](https://basil-hussain.github.io/kinect-to-melfa/#hello) keep the original split-screen timing at 60 fps. The web videos and their previews mask the performers’ faces. The videos use H.264 and omit audio.

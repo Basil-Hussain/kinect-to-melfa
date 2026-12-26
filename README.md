@@ -18,11 +18,11 @@ I worked on the Kinect capture setup, wrote Python routines to extract and conve
 
 ## Human and robot, side by side
 
-Select a preview to watch the motion. The human demonstration appears on the left. The right shows a RoboDK simulation or, for spray painting, a separately recorded lab trial.
+Select a preview to compare the human gesture on the left with the simulated Mitsubishi arm in RoboDK on the right.
 
-| [▶ Hello wave · 8.1 s](https://basil-hussain.github.io/kinect-to-melfa/#hello) | [▶ Shoulder motion · 8.5 s](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [▶ Spray painting · 10.4 s](https://basil-hussain.github.io/kinect-to-melfa/#spray) |
-| :---: | :---: | :---: |
-| [![A person lifts a hand to wave beside a RoboDK arm tracing the arc of the gesture.](docs/media/hello.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#hello) | [![An outstretched arm swings from the shoulder beside the simulated robot.](docs/media/shoulder.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [![A human spray-painting gesture beside a separately recorded paint-free RV-8CRL lab test.](docs/media/spray.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#spray) |
+| [▶ Shoulder motion · 8.5 s](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [▶ Hello wave · 8.1 s](https://basil-hussain.github.io/kinect-to-melfa/#hello) |
+| :---: | :---: |
+| [![An outstretched arm swings from the shoulder beside the simulated robot.](docs/media/shoulder-motion.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [![A person lifts a hand to wave beside a RoboDK arm tracing the arc of the gesture.](docs/media/hello-wave.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#hello) |
 
 ## What the comparison revealed
 
