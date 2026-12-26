@@ -85,11 +85,11 @@ The capstone files are preserved alongside a later Python reconstruction and int
 
 ## Team
 
-**Basil Wahid Hussain · Bhargav Ravindra Koshti · Shriraj Pramod Kasar · Vivek Prakash Gholap**
+**Basil Wahid Hussain · Dinaz Shaukat Kazi**
 
 B.E. Robotics and Automation Engineering, K. K. Wagh Institute of Engineering Education & Research, Nashik, India · 2023–24
 
-Prof. Dr. P. J. Pawar supervised the capstone. Vijay Deore at Gabriel India Limited provided industrial guidance. Dinaz Kazi contributed to the subsequent research and simulation analysis.
+Prof. Dr. P. J. Pawar supervised the capstone. Vijay Deore at Gabriel India Limited provided industrial guidance.
 
 ## License
 
