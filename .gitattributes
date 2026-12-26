@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.mp4 binary
+*.jpg binary
+*.gif binary
+*.rdk binary
+*.bvh -text
+data/angles/*.txt -text
+experiments/shapes/*.csv -text
+experiments/exports/*.txt -text
+experiments/** linguist-vendored
+docs/targets.js linguist-generated

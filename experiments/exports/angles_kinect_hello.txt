@@ -1,0 +1,700 @@
+Frame 1:
+  Joint 1, 2: ['-16.628', '-3.664'] degrees
+  Joint 3: ['-0.199'] degrees
+  Joint 5: ['5.486'] degrees
+
+Frame 2:
+  Joint 1, 2: ['-16.222', '-3.657'] degrees
+  Joint 3: ['0.111'] degrees
+  Joint 5: ['5.448'] degrees
+
+Frame 3:
+  Joint 1, 2: ['-15.317', '-3.624'] degrees
+  Joint 3: ['0.649'] degrees
+  Joint 5: ['5.292'] degrees
+
+Frame 4:
+  Joint 1, 2: ['-14.035', '-3.582'] degrees
+  Joint 3: ['1.455'] degrees
+  Joint 5: ['4.952'] degrees
+
+Frame 5:
+  Joint 1, 2: ['-13.001', '-3.570'] degrees
+  Joint 3: ['2.528'] degrees
+  Joint 5: ['4.631'] degrees
+
+Frame 6:
+  Joint 1, 2: ['-12.685', '26.319'] degrees
+  Joint 3: ['-1.214'] degrees
+  Joint 5: ['4.818'] degrees
+
+Frame 7:
+  Joint 1, 2: ['-10.454', '24.865'] degrees
+  Joint 3: ['1.308'] degrees
+  Joint 5: ['4.841'] degrees
+
+Frame 8:
+  Joint 1, 2: ['-7.671', '23.237'] degrees
+  Joint 3: ['3.232'] degrees
+  Joint 5: ['5.151'] degrees
+
+Frame 9:
+  Joint 1, 2: ['-5.387', '21.971'] degrees
+  Joint 3: ['4.894'] degrees
+  Joint 5: ['5.392'] degrees
+
+Frame 10:
+  Joint 1, 2: ['-2.181', '20.641'] degrees
+  Joint 3: ['7.412'] degrees
+  Joint 5: ['5.496'] degrees
+
+Frame 11:
+  Joint 1, 2: ['1.061', '19.496'] degrees
+  Joint 3: ['9.035'] degrees
+  Joint 5: ['5.704'] degrees
+
+Frame 12:
+  Joint 1, 2: ['3.581', '18.597'] degrees
+  Joint 3: ['10.983'] degrees
+  Joint 5: ['5.830'] degrees
+
+Frame 13:
+  Joint 1, 2: ['7.386', '17.303'] degrees
+  Joint 3: ['13.298'] degrees
+  Joint 5: ['6.207'] degrees
+
+Frame 14:
+  Joint 1, 2: ['10.811', '16.401'] degrees
+  Joint 3: ['15.116'] degrees
+  Joint 5: ['6.939'] degrees
+
+Frame 15:
+  Joint 1, 2: ['14.708', '15.353'] degrees
+  Joint 3: ['17.266'] degrees
+  Joint 5: ['7.721'] degrees
+
+Frame 16:
+  Joint 1, 2: ['18.965', '14.358'] degrees
+  Joint 3: ['18.712'] degrees
+  Joint 5: ['8.657'] degrees
+
+Frame 17:
+  Joint 1, 2: ['22.775', '27.289'] degrees
+  Joint 3: ['20.052'] degrees
+  Joint 5: ['9.533'] degrees
+
+Frame 18:
+  Joint 1, 2: ['27.425', '28.012'] degrees
+  Joint 3: ['20.912'] degrees
+  Joint 5: ['10.907'] degrees
+
+Frame 19:
+  Joint 1, 2: ['32.049', '31.167'] degrees
+  Joint 3: ['21.419'] degrees
+  Joint 5: ['12.029'] degrees
+
+Frame 20:
+  Joint 1, 2: ['36.122', '34.966'] degrees
+  Joint 3: ['22.476'] degrees
+  Joint 5: ['12.701'] degrees
+
+Frame 21:
+  Joint 1, 2: ['38.758', '35.728'] degrees
+  Joint 3: ['22.833'] degrees
+  Joint 5: ['12.058'] degrees
+
+Frame 22:
+  Joint 1, 2: ['41.718', '36.283'] degrees
+  Joint 3: ['22.950'] degrees
+  Joint 5: ['11.759'] degrees
+
+Frame 23:
+  Joint 1, 2: ['44.074', '37.107'] degrees
+  Joint 3: ['23.261'] degrees
+  Joint 5: ['11.678'] degrees
+
+Frame 24:
+  Joint 1, 2: ['45.527', '37.884'] degrees
+  Joint 3: ['23.411'] degrees
+  Joint 5: ['8.772'] degrees
+
+Frame 25:
+  Joint 1, 2: ['47.124', '37.827'] degrees
+  Joint 3: ['23.313'] degrees
+  Joint 5: ['8.375'] degrees
+
+Frame 26:
+  Joint 1, 2: ['48.267', '36.882'] degrees
+  Joint 3: ['23.009'] degrees
+  Joint 5: ['8.507'] degrees
+
+Frame 27:
+  Joint 1, 2: ['48.937', '34.458'] degrees
+  Joint 3: ['22.668'] degrees
+  Joint 5: ['8.757'] degrees
+
+Frame 28:
+  Joint 1, 2: ['49.227', '31.249'] degrees
+  Joint 3: ['22.034'] degrees
+  Joint 5: ['8.979'] degrees
+
+Frame 29:
+  Joint 1, 2: ['49.115', '21.973'] degrees
+  Joint 3: ['21.260'] degrees
+  Joint 5: ['10.081'] degrees
+
+Frame 30:
+  Joint 1, 2: ['48.659', '12.401'] degrees
+  Joint 3: ['21.627'] degrees
+  Joint 5: ['11.666'] degrees
+
+Frame 31:
+  Joint 1, 2: ['47.770', '2.778'] degrees
+  Joint 3: ['23.617'] degrees
+  Joint 5: ['12.222'] degrees
+
+Frame 32:
+  Joint 1, 2: ['46.444', '-4.629'] degrees
+  Joint 3: ['25.319'] degrees
+  Joint 5: ['12.147'] degrees
+
+Frame 33:
+  Joint 1, 2: ['43.800', '-11.740'] degrees
+  Joint 3: ['27.669'] degrees
+  Joint 5: ['11.840'] degrees
+
+Frame 34:
+  Joint 1, 2: ['40.895', '-18.992'] degrees
+  Joint 3: ['29.894'] degrees
+  Joint 5: ['11.700'] degrees
+
+Frame 35:
+  Joint 1, 2: ['37.341', '-26.373'] degrees
+  Joint 3: ['32.149'] degrees
+  Joint 5: ['10.984'] degrees
+
+Frame 36:
+  Joint 1, 2: ['34.447', '-33.497'] degrees
+  Joint 3: ['35.216'] degrees
+  Joint 5: ['10.031'] degrees
+
+Frame 37:
+  Joint 1, 2: ['30.066', '-39.738'] degrees
+  Joint 3: ['37.193'] degrees
+  Joint 5: ['0.184'] degrees
+
+Frame 38:
+  Joint 1, 2: ['26.192', '-47.904'] degrees
+  Joint 3: ['40.396'] degrees
+  Joint 5: ['-4.590'] degrees
+
+Frame 39:
+  Joint 1, 2: ['22.729', '-53.293'] degrees
+  Joint 3: ['41.985'] degrees
+  Joint 5: ['-5.611'] degrees
+
+Frame 40:
+  Joint 1, 2: ['18.515', '-62.467'] degrees
+  Joint 3: ['44.823'] degrees
+  Joint 5: ['-4.081'] degrees
+
+Frame 41:
+  Joint 1, 2: ['14.276', '-65.060'] degrees
+  Joint 3: ['44.330'] degrees
+  Joint 5: ['-2.331'] degrees
+
+Frame 42:
+  Joint 1, 2: ['9.286', '-70.076'] degrees
+  Joint 3: ['44.479'] degrees
+  Joint 5: ['2.624'] degrees
+
+Frame 43:
+  Joint 1, 2: ['6.633', '-73.551'] degrees
+  Joint 3: ['45.778'] degrees
+  Joint 5: ['3.925'] degrees
+
+Frame 44:
+  Joint 1, 2: ['3.610', '-76.626'] degrees
+  Joint 3: ['46.028'] degrees
+  Joint 5: ['3.831'] degrees
+
+Frame 45:
+  Joint 1, 2: ['1.280', '-77.767'] degrees
+  Joint 3: ['45.835'] degrees
+  Joint 5: ['4.272'] degrees
+
+Frame 46:
+  Joint 1, 2: ['-1.272', '-78.698'] degrees
+  Joint 3: ['48.760'] degrees
+  Joint 5: ['4.099'] degrees
+
+Frame 47:
+  Joint 1, 2: ['-5.474', '-79.171'] degrees
+  Joint 3: ['50.309'] degrees
+  Joint 5: ['4.126'] degrees
+
+Frame 48:
+  Joint 1, 2: ['-8.480', '-79.066'] degrees
+  Joint 3: ['52.111'] degrees
+  Joint 5: ['4.672'] degrees
+
+Frame 49:
+  Joint 1, 2: ['-11.258', '-78.911'] degrees
+  Joint 3: ['55.857'] degrees
+  Joint 5: ['5.901'] degrees
+
+Frame 50:
+  Joint 1, 2: ['-13.712', '-78.318'] degrees
+  Joint 3: ['61.173'] degrees
+  Joint 5: ['7.975'] degrees
+
+Frame 51:
+  Joint 1, 2: ['-16.087', '-77.538'] degrees
+  Joint 3: ['66.174'] degrees
+  Joint 5: ['10.379'] degrees
+
+Frame 52:
+  Joint 1, 2: ['-17.410', '-77.029'] degrees
+  Joint 3: ['69.235'] degrees
+  Joint 5: ['12.064'] degrees
+
+Frame 53:
+  Joint 1, 2: ['-18.524', '-76.475'] degrees
+  Joint 3: ['72.119'] degrees
+  Joint 5: ['13.953'] degrees
+
+Frame 54:
+  Joint 1, 2: ['-19.139', '-75.932'] degrees
+  Joint 3: ['73.587'] degrees
+  Joint 5: ['15.460'] degrees
+
+Frame 55:
+  Joint 1, 2: ['-19.125', '-75.681'] degrees
+  Joint 3: ['72.808'] degrees
+  Joint 5: ['15.919'] degrees
+
+Frame 56:
+  Joint 1, 2: ['-18.948', '-75.379'] degrees
+  Joint 3: ['70.593'] degrees
+  Joint 5: ['16.052'] degrees
+
+Frame 57:
+  Joint 1, 2: ['-17.230', '-75.460'] degrees
+  Joint 3: ['67.969'] degrees
+  Joint 5: ['15.786'] degrees
+
+Frame 58:
+  Joint 1, 2: ['-15.447', '-75.501'] degrees
+  Joint 3: ['63.352'] degrees
+  Joint 5: ['14.441'] degrees
+
+Frame 59:
+  Joint 1, 2: ['-14.671', '-75.494'] degrees
+  Joint 3: ['59.823'] degrees
+  Joint 5: ['12.789'] degrees
+
+Frame 60:
+  Joint 1, 2: ['-13.051', '-75.726'] degrees
+  Joint 3: ['54.632'] degrees
+  Joint 5: ['9.556'] degrees
+
+Frame 61:
+  Joint 1, 2: ['-10.976', '-76.058'] degrees
+  Joint 3: ['50.856'] degrees
+  Joint 5: ['6.951'] degrees
+
+Frame 62:
+  Joint 1, 2: ['-8.269', '-76.513'] degrees
+  Joint 3: ['48.139'] degrees
+  Joint 5: ['5.080'] degrees
+
+Frame 63:
+  Joint 1, 2: ['-6.199', '-76.886'] degrees
+  Joint 3: ['46.538'] degrees
+  Joint 5: ['4.123'] degrees
+
+Frame 64:
+  Joint 1, 2: ['-3.798', '-77.299'] degrees
+  Joint 3: ['45.310'] degrees
+  Joint 5: ['3.529'] degrees
+
+Frame 65:
+  Joint 1, 2: ['-5.046', '-76.877'] degrees
+  Joint 3: ['45.796'] degrees
+  Joint 5: ['3.593'] degrees
+
+Frame 66:
+  Joint 1, 2: ['-6.365', '-76.379'] degrees
+  Joint 3: ['47.117'] degrees
+  Joint 5: ['3.715'] degrees
+
+Frame 67:
+  Joint 1, 2: ['-7.580', '-75.879'] degrees
+  Joint 3: ['49.365'] degrees
+  Joint 5: ['3.843'] degrees
+
+Frame 68:
+  Joint 1, 2: ['-8.485', '-75.443'] degrees
+  Joint 3: ['52.972'] degrees
+  Joint 5: ['3.802'] degrees
+
+Frame 69:
+  Joint 1, 2: ['-9.338', '-74.919'] degrees
+  Joint 3: ['58.474'] degrees
+  Joint 5: ['3.483'] degrees
+
+Frame 70:
+  Joint 1, 2: ['-9.397', '-74.513'] degrees
+  Joint 3: ['65.084'] degrees
+  Joint 5: ['3.669'] degrees
+
+Frame 71:
+  Joint 1, 2: ['-9.638', '-74.285'] degrees
+  Joint 3: ['70.026'] degrees
+  Joint 5: ['4.274'] degrees
+
+Frame 72:
+  Joint 1, 2: ['-9.859', '-74.172'] degrees
+  Joint 3: ['76.382'] degrees
+  Joint 5: ['5.522'] degrees
+
+Frame 73:
+  Joint 1, 2: ['-10.196', '-73.951'] degrees
+  Joint 3: ['81.066'] degrees
+  Joint 5: ['7.955'] degrees
+
+Frame 74:
+  Joint 1, 2: ['-10.355', '-73.816'] degrees
+  Joint 3: ['83.508'] degrees
+  Joint 5: ['9.738'] degrees
+
+Frame 75:
+  Joint 1, 2: ['-9.931', '-73.648'] degrees
+  Joint 3: ['86.282'] degrees
+  Joint 5: ['11.278'] degrees
+
+Frame 76:
+  Joint 1, 2: ['-9.931', '-73.501'] degrees
+  Joint 3: ['85.997'] degrees
+  Joint 5: ['11.898'] degrees
+
+Frame 77:
+  Joint 1, 2: ['-9.647', '-73.452'] degrees
+  Joint 3: ['84.110'] degrees
+  Joint 5: ['11.920'] degrees
+
+Frame 78:
+  Joint 1, 2: ['-9.266', '-73.455'] degrees
+  Joint 3: ['80.405'] degrees
+  Joint 5: ['11.157'] degrees
+
+Frame 79:
+  Joint 1, 2: ['-8.606', '-73.526'] degrees
+  Joint 3: ['75.703'] degrees
+  Joint 5: ['9.786'] degrees
+
+Frame 80:
+  Joint 1, 2: ['-8.202', '-73.549'] degrees
+  Joint 3: ['71.054'] degrees
+  Joint 5: ['8.204'] degrees
+
+Frame 81:
+  Joint 1, 2: ['-6.681', '-73.908'] degrees
+  Joint 3: ['65.151'] degrees
+  Joint 5: ['6.283'] degrees
+
+Frame 82:
+  Joint 1, 2: ['-5.190', '-74.420'] degrees
+  Joint 3: ['59.245'] degrees
+  Joint 5: ['3.163'] degrees
+
+Frame 83:
+  Joint 1, 2: ['-3.799', '-74.877'] degrees
+  Joint 3: ['53.630'] degrees
+  Joint 5: ['5.144'] degrees
+
+Frame 84:
+  Joint 1, 2: ['-2.175', '-75.453'] degrees
+  Joint 3: ['48.693'] degrees
+  Joint 5: ['5.578'] degrees
+
+Frame 85:
+  Joint 1, 2: ['-0.971', '-75.939'] degrees
+  Joint 3: ['46.023'] degrees
+  Joint 5: ['4.913'] degrees
+
+Frame 86:
+  Joint 1, 2: ['-0.453', '-76.318'] degrees
+  Joint 3: ['44.176'] degrees
+  Joint 5: ['3.823'] degrees
+
+Frame 87:
+  Joint 1, 2: ['-0.311', '-76.559'] degrees
+  Joint 3: ['43.188'] degrees
+  Joint 5: ['3.161'] degrees
+
+Frame 88:
+  Joint 1, 2: ['-0.405', '-76.848'] degrees
+  Joint 3: ['42.320'] degrees
+  Joint 5: ['2.605'] degrees
+
+Frame 89:
+  Joint 1, 2: ['-0.820', '-77.065'] degrees
+  Joint 3: ['41.954'] degrees
+  Joint 5: ['2.645'] degrees
+
+Frame 90:
+  Joint 1, 2: ['-1.167', '-77.387'] degrees
+  Joint 3: ['42.894'] degrees
+  Joint 5: ['2.480'] degrees
+
+Frame 91:
+  Joint 1, 2: ['-1.920', '-77.691'] degrees
+  Joint 3: ['44.474'] degrees
+  Joint 5: ['2.193'] degrees
+
+Frame 92:
+  Joint 1, 2: ['-2.355', '-77.939'] degrees
+  Joint 3: ['46.472'] degrees
+  Joint 5: ['1.877'] degrees
+
+Frame 93:
+  Joint 1, 2: ['-3.181', '-77.930'] degrees
+  Joint 3: ['49.036'] degrees
+  Joint 5: ['1.848'] degrees
+
+Frame 94:
+  Joint 1, 2: ['-3.816', '-77.725'] degrees
+  Joint 3: ['51.725'] degrees
+  Joint 5: ['1.821'] degrees
+
+Frame 95:
+  Joint 1, 2: ['-4.396', '-77.086'] degrees
+  Joint 3: ['57.479'] degrees
+  Joint 5: ['1.466'] degrees
+
+Frame 96:
+  Joint 1, 2: ['-4.720', '-76.714'] degrees
+  Joint 3: ['60.638'] degrees
+  Joint 5: ['1.488'] degrees
+
+Frame 97:
+  Joint 1, 2: ['-5.124', '-76.178'] degrees
+  Joint 3: ['65.088'] degrees
+  Joint 5: ['4.061'] degrees
+
+Frame 98:
+  Joint 1, 2: ['-5.555', '-75.785'] degrees
+  Joint 3: ['67.864'] degrees
+  Joint 5: ['5.811'] degrees
+
+Frame 99:
+  Joint 1, 2: ['-6.326', '-75.256'] degrees
+  Joint 3: ['71.030'] degrees
+  Joint 5: ['7.703'] degrees
+
+Frame 100:
+  Joint 1, 2: ['-6.900', '-74.830'] degrees
+  Joint 3: ['73.441'] degrees
+  Joint 5: ['9.120'] degrees
+
+Frame 101:
+  Joint 1, 2: ['-7.178', '-74.488'] degrees
+  Joint 3: ['74.914'] degrees
+  Joint 5: ['9.715'] degrees
+
+Frame 102:
+  Joint 1, 2: ['-7.052', '-74.341'] degrees
+  Joint 3: ['75.127'] degrees
+  Joint 5: ['9.800'] degrees
+
+Frame 103:
+  Joint 1, 2: ['-6.747', '-74.186'] degrees
+  Joint 3: ['74.203'] degrees
+  Joint 5: ['9.563'] degrees
+
+Frame 104:
+  Joint 1, 2: ['-6.491', '-74.272'] degrees
+  Joint 3: ['72.951'] degrees
+  Joint 5: ['9.575'] degrees
+
+Frame 105:
+  Joint 1, 2: ['-6.063', '-74.404'] degrees
+  Joint 3: ['70.993'] degrees
+  Joint 5: ['8.872'] degrees
+
+Frame 106:
+  Joint 1, 2: ['-4.969', '-74.647'] degrees
+  Joint 3: ['68.655'] degrees
+  Joint 5: ['8.622'] degrees
+
+Frame 107:
+  Joint 1, 2: ['-4.580', '-74.772'] degrees
+  Joint 3: ['65.135'] degrees
+  Joint 5: ['8.161'] degrees
+
+Frame 108:
+  Joint 1, 2: ['-4.331', '-74.972'] degrees
+  Joint 3: ['61.626'] degrees
+  Joint 5: ['7.272'] degrees
+
+Frame 109:
+  Joint 1, 2: ['-4.336', '-75.257'] degrees
+  Joint 3: ['56.455'] degrees
+  Joint 5: ['4.209'] degrees
+
+Frame 110:
+  Joint 1, 2: ['-4.906', '-75.142'] degrees
+  Joint 3: ['50.576'] degrees
+  Joint 5: ['-1.054'] degrees
+
+Frame 111:
+  Joint 1, 2: ['-5.059', '-75.199'] degrees
+  Joint 3: ['45.029'] degrees
+  Joint 5: ['-4.021'] degrees
+
+Frame 112:
+  Joint 1, 2: ['-2.508', '-76.213'] degrees
+  Joint 3: ['40.956'] degrees
+  Joint 5: ['-5.205'] degrees
+
+Frame 113:
+  Joint 1, 2: ['-1.247', '-76.638'] degrees
+  Joint 3: ['37.546'] degrees
+  Joint 5: ['-5.345'] degrees
+
+Frame 114:
+  Joint 1, 2: ['-1.153', '-76.618'] degrees
+  Joint 3: ['35.991'] degrees
+  Joint 5: ['-5.249'] degrees
+
+Frame 115:
+  Joint 1, 2: ['-2.307', '-75.810'] degrees
+  Joint 3: ['33.664'] degrees
+  Joint 5: ['-4.450'] degrees
+
+Frame 116:
+  Joint 1, 2: ['-3.056', '-74.908'] degrees
+  Joint 3: ['32.502'] degrees
+  Joint 5: ['-3.832'] degrees
+
+Frame 117:
+  Joint 1, 2: ['-3.747', '-74.093'] degrees
+  Joint 3: ['31.660'] degrees
+  Joint 5: ['-4.742'] degrees
+
+Frame 118:
+  Joint 1, 2: ['-4.576', '-72.638'] degrees
+  Joint 3: ['30.090'] degrees
+  Joint 5: ['-6.043'] degrees
+
+Frame 119:
+  Joint 1, 2: ['-4.843', '-71.380'] degrees
+  Joint 3: ['28.468'] degrees
+  Joint 5: ['-6.584'] degrees
+
+Frame 120:
+  Joint 1, 2: ['-4.341', '-69.739'] degrees
+  Joint 3: ['26.275'] degrees
+  Joint 5: ['-7.835'] degrees
+
+Frame 121:
+  Joint 1, 2: ['-3.244', '-67.646'] degrees
+  Joint 3: ['23.959'] degrees
+  Joint 5: ['-8.216'] degrees
+
+Frame 122:
+  Joint 1, 2: ['-1.918', '-66.693'] degrees
+  Joint 3: ['22.790'] degrees
+  Joint 5: ['-8.499'] degrees
+
+Frame 123:
+  Joint 1, 2: ['-0.080', '-64.711'] degrees
+  Joint 3: ['21.302'] degrees
+  Joint 5: ['-8.905'] degrees
+
+Frame 124:
+  Joint 1, 2: ['-4.029', '17.954'] degrees
+  Joint 3: ['2.815'] degrees
+  Joint 5: ['-0.143'] degrees
+
+Frame 125:
+  Joint 1, 2: ['-2.364', '16.715'] degrees
+  Joint 3: ['3.215'] degrees
+  Joint 5: ['2.538'] degrees
+
+Frame 126:
+  Joint 1, 2: ['-0.051', '15.114'] degrees
+  Joint 3: ['4.343'] degrees
+  Joint 5: ['4.041'] degrees
+
+Frame 127:
+  Joint 1, 2: ['2.364', '13.849'] degrees
+  Joint 3: ['5.173'] degrees
+  Joint 5: ['5.430'] degrees
+
+Frame 128:
+  Joint 1, 2: ['4.755', '12.770'] degrees
+  Joint 3: ['5.879'] degrees
+  Joint 5: ['6.023'] degrees
+
+Frame 129:
+  Joint 1, 2: ['7.401', '11.936'] degrees
+  Joint 3: ['6.713'] degrees
+  Joint 5: ['6.124'] degrees
+
+Frame 130:
+  Joint 1, 2: ['9.802', '11.278'] degrees
+  Joint 3: ['8.366'] degrees
+  Joint 5: ['6.290'] degrees
+
+Frame 131:
+  Joint 1, 2: ['11.962', '10.835'] degrees
+  Joint 3: ['9.631'] degrees
+  Joint 5: ['6.380'] degrees
+
+Frame 132:
+  Joint 1, 2: ['15.302', '10.176'] degrees
+  Joint 3: ['11.063'] degrees
+  Joint 5: ['6.146'] degrees
+
+Frame 133:
+  Joint 1, 2: ['18.884', '9.961'] degrees
+  Joint 3: ['12.904'] degrees
+  Joint 5: ['5.769'] degrees
+
+Frame 134:
+  Joint 1, 2: ['22.451', '9.884'] degrees
+  Joint 3: ['14.137'] degrees
+  Joint 5: ['5.607'] degrees
+
+Frame 135:
+  Joint 1, 2: ['26.983', '9.802'] degrees
+  Joint 3: ['15.387'] degrees
+  Joint 5: ['5.755'] degrees
+
+Frame 136:
+  Joint 1, 2: ['31.421', '9.651'] degrees
+  Joint 3: ['16.020'] degrees
+  Joint 5: ['5.517'] degrees
+
+Frame 137:
+  Joint 1, 2: ['34.811', '9.488'] degrees
+  Joint 3: ['16.078'] degrees
+  Joint 5: ['5.700'] degrees
+
+Frame 138:
+  Joint 1, 2: ['38.603', '9.334'] degrees
+  Joint 3: ['16.141'] degrees
+  Joint 5: ['6.501'] degrees
+
+Frame 139:
+  Joint 1, 2: ['41.594', '9.213'] degrees
+  Joint 3: ['16.942'] degrees
+  Joint 5: ['6.146'] degrees
+
+Frame 140:
+  Joint 1, 2: ['43.484', '39.952'] degrees
+  Joint 3: ['19.963'] degrees
+  Joint 5: ['0.502'] degrees
+
