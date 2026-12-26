@@ -1,9 +1,9 @@
 """Trace a recorded arm sweep through two exports and a saved simulation."""
 
 import ast
+import re
 from dataclasses import dataclass
 from pathlib import Path
-import re
 
 from .bvh import Motion, load
 from .station import read_targets
@@ -57,15 +57,15 @@ def check_export(path: Path, source: list[tuple[float, ...]], arm_axes: int) -> 
     if len(records) != len(source) * 3:
         raise ValueError(f"Unexpected joint group count in {path.name}")
     for i, frame in enumerate(source):
-        group = records[3 * i:3 * i + 3]
+        group = records[3 * i : 3 * i + 3]
         if tuple(key for key, _ in group) != layout:
-            raise ValueError(f"Unexpected layout in {path.name} at frame {i+1}")
+            raise ValueError(f"Unexpected layout in {path.name} at frame {i + 1}")
         values = tuple(float(v) for _, row in group for v in ast.literal_eval(row))
-        expected = frame[3 - arm_axes:]
+        expected = frame[3 - arm_axes :]
         if len(values) != len(expected) or not all(
             abs(x - y) <= 0.001 for x, y in zip(values, expected)
         ):
-            raise ValueError(f"Angle mismatch in {path.name} at frame {i+1}")
+            raise ValueError(f"Angle mismatch in {path.name} at frame {i + 1}")
     labels = list(re.finditer(r"Frame (\d+):", text))
     for label in labels:
         if text.count("Joint ", 0, label.start()) != 3 * (int(label[1]) - 1):
@@ -79,7 +79,9 @@ def run() -> tuple[Motion, list[Sample], tuple[int, int]]:
     source = rotations(capture)
     if len(source) != 303 or abs(capture.interval - arm.interval) > 1e-6:
         raise ValueError("Unexpected capture length or timing")
-    for frame, (wide, reduced) in enumerate(zip(source, rotations(arm), strict=True), 1):
+    for frame, (wide, reduced) in enumerate(
+        zip(source, rotations(arm), strict=True), 1
+    ):
         if any(abs(a - b) > 0.00001 for a, b in zip(wide, reduced)):
             raise ValueError(f"Changed selected channels at frame {frame}")
     folder = ROOT / "data/angles"

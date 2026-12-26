@@ -2,8 +2,8 @@
 
 import argparse
 import csv
-from pathlib import Path
 import sys
+from pathlib import Path
 
 from .analysis import map_frame, rotations
 from .bvh import Motion, load
@@ -20,8 +20,12 @@ def convert(motion: Motion, start: int = 1, stride: int = 1):
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", type=Path, help="BVH with the project's right-arm joint names")
-    parser.add_argument("--start", type=int, default=1, help="first source frame (1-based)")
+    parser.add_argument(
+        "input", type=Path, help="BVH with the project's right-arm joint names"
+    )
+    parser.add_argument(
+        "--start", type=int, default=1, help="first source frame (1-based)"
+    )
     parser.add_argument("--stride", type=int, default=1, help="retain every Nth frame")
     args = parser.parse_args()
     try:
@@ -29,7 +33,18 @@ def main() -> None:
     except (ValueError, OSError) as exc:
         parser.error(str(exc))
     writer = csv.writer(sys.stdout, lineterminator="\n")
-    writer.writerow(["frame", "capture_s", "j1_deg", "j2_deg", "j3_deg", "j4_deg", "j5_deg", "j6_deg"])
+    writer.writerow(
+        [
+            "frame",
+            "capture_s",
+            "j1_deg",
+            "j2_deg",
+            "j3_deg",
+            "j4_deg",
+            "j5_deg",
+            "j6_deg",
+        ]
+    )
     writer.writerows(rows)
 
 

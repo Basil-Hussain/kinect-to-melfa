@@ -2,9 +2,9 @@
 
 import hashlib
 import math
-from pathlib import Path
 import struct
 import zlib
+from pathlib import Path
 
 # This layout is specific to this save. Fail closed for any other file.
 STATION_SHA256 = "82d3b769a07172709e1bf4c82127771d320cf9869d69d19f1a644c2d45000b28"

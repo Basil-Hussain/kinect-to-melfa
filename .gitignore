@@ -14,3 +14,4 @@ dist/
 *.bak
 *.log
 sweep.csv
+.ruff_cache/

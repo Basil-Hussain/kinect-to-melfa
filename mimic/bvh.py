@@ -22,8 +22,11 @@ class Motion:
 
 def load(path: Path) -> Motion:
     """Load the line-oriented BVH exports used in this project, one row per frame."""
-    lines = iter(line.strip() for line in path.read_text(encoding="utf-8-sig").splitlines()
-                 if line.strip())
+    lines = iter(
+        line.strip()
+        for line in path.read_text(encoding="utf-8-sig").splitlines()
+        if line.strip()
+    )
     if next(lines, None) != "HIERARCHY":
         raise ValueError("Missing HIERARCHY")
     channels = []

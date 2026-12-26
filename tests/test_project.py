@@ -2,11 +2,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from mimic.__main__ import outputs
 from mimic.analysis import FRAMES, ROOT, Sample, check_export, map_frame, rotations, run
 from mimic.bvh import load
 from mimic.convert import convert
 from mimic.station import read_targets
-from mimic.__main__ import outputs
 
 
 class ProjectTests(unittest.TestCase):
@@ -27,7 +27,9 @@ class ProjectTests(unittest.TestCase):
     def test_first_frame_mapping(self):
         first = map_frame(rotations(self.motion)[0])
         self.assertEqual(first, (43.4504, -2.43367, 23.8791, 0, 0.202821, 0))
-        for actual, expected in zip(self.samples[0].stored, (43.45, -2.43, 23.87, 0, 0.2, 0)):
+        for actual, expected in zip(
+            self.samples[0].stored, (43.45, -2.43, 23.87, 0, 0.2, 0)
+        ):
             self.assertAlmostEqual(actual, expected, places=7)
 
     def test_uniform_resampling_is_configurable(self):
@@ -37,7 +39,10 @@ class ProjectTests(unittest.TestCase):
 
     def test_sampling_parameters(self):
         for start, stride in [(0, 1), (304, 1), (1, 0), (10, -3)]:
-            with self.subTest(start=start, stride=stride), self.assertRaises(ValueError):
+            with (
+                self.subTest(start=start, stride=stride),
+                self.assertRaises(ValueError),
+            ):
                 list(convert(self.motion, start=start, stride=stride))
 
     def test_sampling(self):
@@ -51,8 +56,10 @@ class ProjectTests(unittest.TestCase):
         self.assertEqual(self.labels, (255, 255))
 
     def test_known_deviations(self):
-        self.assertEqual([(s.number, s.frame, s.flags) for s in self.samples if s.flags],
-                         [(34, 117, (5,)), (45, 150, (2,)), (61, 198, (5,))])
+        self.assertEqual(
+            [(s.number, s.frame, s.flags) for s in self.samples if s.flags],
+            [(34, 117, (5,)), (45, 150, (2,)), (61, 198, (5,))],
+        )
         self.assertAlmostEqual(self.samples[44].differences[1], -100.009)
         self.assertEqual(sum(not s.flags for s in self.samples), 93)
         for s in self.samples:
@@ -86,7 +93,8 @@ class ImportTests(unittest.TestCase):
         self.path.write_text(
             "HIERARCHY\nROOT Rig\n{\nOFFSET 0 0 0\n"
             "CHANNELS 3 Zrotation Yrotation Xrotation\n}\nMOTION\n"
-            f"Frames: {count}\nFrame Time: 0.04\n{row}\n", encoding="utf-8"
+            f"Frames: {count}\nFrame Time: 0.04\n{row}\n",
+            encoding="utf-8",
         )
 
     def test_named_channels(self):
