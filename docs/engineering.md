@@ -55,6 +55,30 @@ The two targets on either side of target 45 store 108.93° and 109.79° for J2. 
 
 Among the four moving axes, 381 of 384 values agree within tolerance. At 93 of the 96 targets, every axis agrees. These counts describe correspondence between files. A physical tracking test would require synchronized commanded and measured trajectories.
 
+## Joint limits and rate checks
+
+Target 45 illustrates why two checks are useful. Frame 150 maps to **111.209°** on J2, above the standard upper limit of 110°. The stored target is **11.20°**, inside the range. Moving from 108.93° at target 44 to 11.20° about 0.1 seconds later would require an average rate of about **977°/s** on the capture timeline. The rate check catches the jump even though both stored angles are in range.
+
+The [checker](../mimic/checks.py) uses the standard RV-8CRL specifications from [Mitsubishi Electric's MELFA CR series catalogue, PDF page 12](https://dl.mitsubishielectric.com/dl/fa/document/catalog/robot/l-09123eng/l09123a.pdf#page=12).
+
+| Axis | Allowed angle (inclusive) | Published peak speed |
+| --- | ---: | ---: |
+| J1 | −170° to 170° | 288°/s |
+| J2 | −110° to 110° | 321°/s |
+| J3 | 0° to 165° | 360°/s |
+| J4 | −200° to 200° | 337°/s |
+| J5 | −120° to 120° | 450°/s |
+| J6 | −360° to 360° | 720°/s |
+
+For each consecutive pair of output rows, the checker divides the absolute joint angle change by the elapsed capture time. It preserves full turns and accounts for gaps in frame numbers. With `--stride`, skipped frames are outside the check. Use the default stride of 1 to inspect every frame. A positive `--max-deg-s` sets a second ceiling for all axes. The lower ceiling applies on each axis.
+
+| Input to [the converter](../README.md#check-a-motion-for-joint-limits-and-jumps) | Findings at default limits |
+| --- | --- |
+| `data/capture.bvh --check` | J2 exceeds 110° at frames 148–152. J5 reaches 472.4°/s from frame 163 to 164. |
+| `--station --check` | J2 jumps at 44 → 45 → 46 (977.3 and 985.9°/s). J5 jumps at 60 → 61 → 62 (630.1 and 671.8°/s). |
+
+These are estimates based on the recording. Robot execution times are unknown. Mounting can restrict J1, and the achievable speeds depend on posture, travel and load. The check leaves each angle unchanged and does not evaluate collisions, singularities, acceleration or controller limits. A clean result cannot establish safe operation.
+
 ## Other approaches the team explored
 
 The upper arm has three rotational degrees of freedom. The team investigated representing shoulder motion with two angles while preserving the approximate direction of the upper arm. Another design objective was to limit changes between successive solutions. The [archived prototypes](../experiments/) contain frame-by-frame approximations. The station examined here supports direct channel selection and subsampling. The comparison therefore makes no claim that a shoulder optimizer generated the 96 vectors.

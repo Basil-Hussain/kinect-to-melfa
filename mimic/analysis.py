@@ -8,7 +8,11 @@ from pathlib import Path
 from .bvh import Motion, load
 from .station import read_targets
 
+# Editable installs use the checkout. Wheel users can run project commands
+# from a separate checkout without bundling recordings in the software package.
 ROOT = Path(__file__).resolve().parents[1]
+if not (ROOT / "data/capture.bvh").is_file():
+    ROOT = Path.cwd()
 FRAMES = (1, *range(21, 304, 3))  # One-based frame numbers in this recording
 TOLERANCE = 0.01  # degrees
 CHANNELS = (
@@ -74,6 +78,11 @@ def check_export(path: Path, source: list[tuple[float, ...]], arm_axes: int) -> 
 
 
 def run() -> tuple[Motion, list[Sample], tuple[int, int]]:
+    if not (ROOT / "data/capture.bvh").is_file():
+        raise FileNotFoundError(
+            "This command requires project data. Run from a kinect-to-melfa "
+            "checkout or install it there with python -m pip install -e ."
+        )
     capture = load(ROOT / "data/capture.bvh")
     arm = load(ROOT / "data/arm.bvh")
     source = rotations(capture)

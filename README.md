@@ -1,5 +1,7 @@
 # Kinect to MELFA
 
+[![CI](https://github.com/Basil-Hussain/kinect-to-melfa/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Basil-Hussain/kinect-to-melfa/actions/workflows/ci.yml)
+
 **Programming an industrial robot from a human spray-painting gesture**
 
 We recorded an arm sweep with a Kinect, converted the motion into joint angles in Python and inspected the result in RoboDK. Our team also demonstrated paint-free motion on a six-axis Mitsubishi MELFA RV-8CRL in the lab.
@@ -45,6 +47,30 @@ python -m mimic --export
 python tools/plot_review.py
 ```
 
+### Check a motion for joint limits and jumps
+
+Install the two commands from the repository root in a Python 3.10+ virtual environment. The package has no third-party runtime dependencies.
+
+```bash
+python -m pip install -e .
+mimic --check
+```
+
+`mimic --check` verifies that the published results can be reproduced. The [CI workflow](.github/workflows/ci.yml) runs this check and the tests on every push and pull request.
+
+`mimic-convert --check` screens the six joint angles and their rates of change. To try it without installing, replace `mimic-convert` with `python -m mimic.convert`.
+
+```bash
+mimic-convert data/capture.bvh --check > sweep.csv
+mimic-convert --station --check > station.csv
+```
+
+**Both examples intentionally return exit code 1.** The mapped capture has five J2 range violations and one J5 rate warning. The saved station has four rate warnings, entering and leaving targets 45 and 61. The converter writes the full CSV to standard output and sends findings to standard error. Exit code 0 means the conversion completed without findings. Code 2 indicates invalid input or arguments.
+
+For a stricter rate threshold, use `mimic-convert data/capture.bvh --max-deg-s 180 > sweep.csv`. This enables checking and keeps any lower per-axis limit. The project analysis and `--station` need the data in this checkout.
+
+**Offline review only.** Rates use capture timestamps. The [engineering notes](docs/engineering.md#joint-limits-and-rate-checks) explain the assumptions and why these checks cannot establish that a robot path is safe to execute.
+
 ## Project files
 
 | Start here | What you can inspect |
@@ -64,3 +90,7 @@ The capstone files are preserved alongside a later Python reconstruction and int
 B.E. Robotics and Automation Engineering, K. K. Wagh Institute of Engineering Education & Research, Nashik, India · 2023–24
 
 Prof. Dr. P. J. Pawar supervised the capstone. Vijay Deore at Gabriel India Limited provided industrial guidance. Dinaz Kazi contributed to the subsequent research and simulation analysis.
+
+## License
+
+The [MIT License](LICENSE) covers the original software in `mimic/`, `tools/`, `tests/`, the interactive viewer code and their software documentation. It grants no additional rights to the recordings, station files, media, archived student experiments or third-party materials.

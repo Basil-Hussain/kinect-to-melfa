@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kinect-to-melfa"
+version = "0.1.0"
+description = "Offline BVH conversion and joint checks for the Mitsubishi RV-8CRL"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+mimic = "mimic.__main__:main"
+mimic-convert = "mimic.convert:main"
+
+[tool.setuptools]
+packages = ["mimic"]

@@ -84,7 +84,10 @@ def main() -> None:
         "--check", action="store_true", help="fail if committed outputs differ"
     )
     args = parser.parse_args()
-    motion, samples, counts = run()
+    try:
+        motion, samples, counts = run()
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
     print(f"Capture: {len(motion.samples)} frames at {1 / motion.interval:.2f} Hz")
     print(
         f"Exports: {len(motion.samples)} numeric groups each, "
