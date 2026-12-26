@@ -106,4 +106,4 @@ The lab clip is a silent crop from 12 to 48 seconds of the original lab recordin
 
 ### Side-by-side motion recordings
 
-The [motion viewer](https://basil-hussain.github.io/kinect-to-melfa/#comparisons) shows the human demonstration on the left and the RoboDK simulation on the right. Both [Shoulder motion](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) and [Hello wave](https://basil-hussain.github.io/kinect-to-melfa/#hello) keep the original split-screen timing at 60 fps. The web videos and their previews mask the performers’ faces. The videos use H.264 and omit audio.
+The [motion viewer](https://basil-hussain.github.io/kinect-to-melfa/#comparisons) shows the human demonstration on the left and the RoboDK simulation on the right. [Shoulder motion](https://basil-hussain.github.io/kinect-to-melfa/#shoulder), [Hello wave](https://basil-hussain.github.io/kinect-to-melfa/#hello) and [Elbow motion](https://basil-hussain.github.io/kinect-to-melfa/#elbow) keep the original split-screen timing at 60 fps. The web videos and their previews mask the performers’ faces. The videos use H.264 and omit audio.

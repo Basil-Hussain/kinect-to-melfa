@@ -48,9 +48,9 @@
   function linkedClip() {
     // Keep previously shared links pointing to the replacement demonstration.
     if (location.hash === "#spray") {
-      if (location.protocol !== "file:") history.replaceState(null, "", "#shoulder");
+      if (location.protocol !== "file:") history.replaceState(null, "", "#elbow");
       gallery.scrollIntoView();
-      return document.getElementById("shoulder");
+      return document.getElementById("elbow");
     }
     return clips.find((clip) => "#" + clip.id === location.hash);
   }

@@ -20,9 +20,9 @@ I worked on the Kinect capture setup, wrote Python routines to extract and conve
 
 Select a preview to compare the human gesture on the left with the simulated Mitsubishi arm in RoboDK on the right.
 
-| [▶ Shoulder motion · 8.5 s](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [▶ Hello wave · 8.1 s](https://basil-hussain.github.io/kinect-to-melfa/#hello) |
-| :---: | :---: |
-| [![An outstretched arm swings from the shoulder beside the simulated robot.](docs/media/shoulder-motion.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [![A person lifts a hand to wave beside a RoboDK arm tracing the arc of the gesture.](docs/media/hello-wave.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#hello) |
+| [▶ Shoulder motion · 8.5 s](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [▶ Hello wave · 8.1 s](https://basil-hussain.github.io/kinect-to-melfa/#hello) | [▶ Elbow motion · 6.8 s](https://basil-hussain.github.io/kinect-to-melfa/#elbow) |
+| :---: | :---: | :---: |
+| [![An outstretched arm swings from the shoulder beside the simulated robot.](docs/media/shoulder-motion.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#shoulder) | [![A person lifts a hand to wave beside a RoboDK arm tracing the arc of the gesture.](docs/media/hello-wave.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#hello) | [![A person bends an elbow beside a simulated Mitsubishi arm.](docs/media/elbow-motion.jpg)](https://basil-hussain.github.io/kinect-to-melfa/#elbow) |
 
 ## What the comparison revealed
 
